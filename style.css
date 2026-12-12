@@ -1,0 +1,11 @@
+:root{--bg:#F8F4EB;--ink:#1F1F1D;--mineral:#D9D2C7;--accent:#8a5236}
+@media (prefers-color-scheme:dark){:root{--bg:#1F1F1D;--ink:#F8F4EB;--mineral:#3a3935;--accent:#C67F56}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,"SF Pro Text",system-ui,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1,h2{font-family:"New York",Georgia,serif;font-weight:500;line-height:1.2}
+h1{font-size:2.2rem;margin:0 0 .5rem}h2{font-size:1.3rem;margin:2.2rem 0 .4rem}
+.lede{opacity:.75;margin:0 0 2rem}
+a{color:var(--accent)}ul{padding-left:1.2rem}li{margin:.3rem 0}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--mineral);font-size:.9rem;opacity:.7}
+.wordmark{font-family:"New York",Georgia,serif;letter-spacing:.02em;opacity:.8;margin-bottom:2rem}
